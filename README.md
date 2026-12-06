@@ -66,7 +66,7 @@ de ejecución del atacante podría afectar la capacidad del SIEM de capturar
 eventos, pero no se validó de forma controlada ni se repitió el experimento.
 
 ## Mi aporte
-EEjecuté el caso de persistencia (pasos 1 a 6) y realicé el análisis completo
+Ejecuté el caso de persistencia (pasos 1 a 6) y realicé el análisis completo
 de detección sobre este caso: Suricata y Snort (offline, PCAP), Zeek (offline,
 conn.log), Wazuh (host) y la correlación con Centinela (Gemini/MCP).
 
