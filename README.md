@@ -46,11 +46,11 @@ MITRE ATT&CK:
 
 | Herramienta | ¿Detectó el ataque? | Qué vio |
 |---|---|---|
-| **Suricata** (offline, PCAP) | Sí | Acceso por WinRM y sesión Meterpreter (230 de 510 alertas relevantes)
-| **Snort** (offline, mismo PCAP) | No | 0 % de alertas relevantes; solo ruido de pruebas de conectividad 
-| **Zeek** (offline, conn.log) | No alerta, sí traza | 28 conexiones (15 del ataque): WinRM (puerto 5985) y Meterpreter (puerto 4444)
-| **Wazuh** (host) | Parcial | Detectó el login inicial y la evasión de auditoría (Defense Evasion); no vio la tarea programada por falta de telemetría
-| **Centinela (Gemini/MCP) Correlacionó host + red para reconstruir la secuencia completa del ataque
+| **Suricata** (offline, PCAP) | Sí | Acceso por WinRM y sesión Meterpreter (230 de 510 alertas relevantes) |
+| **Snort** (offline, mismo PCAP) | No | 0 % de alertas relevantes; solo ruido de pruebas de conectividad |
+| **Zeek** (offline, conn.log) | No alerta, sí traza | 28 conexiones (15 del ataque): WinRM (puerto 5985) y Meterpreter (puerto 4444) |
+| **Wazuh** (host) | Parcial | Detectó el login inicial y la evasión de auditoría (Defense Evasion); no vio la tarea programada por falta de telemetría |
+| **Centinela (Gemini/MCP)** | — | Correlacionó host + red para reconstruir la secuencia completa del ataque |
 
 ## Hallazgo principal
 Un atacante con privilegios de administrador puede desactivar la auditoría de
