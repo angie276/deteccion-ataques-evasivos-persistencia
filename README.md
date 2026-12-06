@@ -48,7 +48,7 @@ MITRE ATT&CK:
 |---|---|---|
 | **Suricata** (offline, PCAP) | Sí | Acceso por WinRM y sesión Meterpreter (230 de 510 alertas relevantes) |
 | **Snort** (offline, mismo PCAP) | No | 0 % de alertas relevantes; solo ruido de pruebas de conectividad |
-| **Zeek** (offline, conn.log) | No alerta, sí traza | 28 conexiones (15 del ataque): WinRM (puerto 5985) y Meterpreter (puerto 4444) |
+| **Zeek** (offline, conn.log) | No alerta, sí traza | 30 conexiones (15 del ataque): WinRM (puerto 5985) y Meterpreter (puerto 4444) |
 | **Wazuh** (host) | Parcial | Detectó el login inicial y la evasión de auditoría (Defense Evasion); no vio la tarea programada por falta de telemetría |
 | **Centinela (Gemini/MCP)** | — | Correlacionó host + red para reconstruir la secuencia completa del ataque |
 
@@ -76,14 +76,26 @@ repositorio recoge el análisis y las conclusiones del informe final del curso,
 no el entorno ejecutable.
 
 ## Evidencias
+
+
 **Persistencia verificada tras reinicio (sesión Meterpreter automática):**
 
+<img width="702" height="667" alt="image" src="https://github.com/user-attachments/assets/af54bfad-38f0-437f-ac2f-3735e33a4098" />
+
+
+**Zeek: conexiones por puerto de destino (conn.log filtrado):**
+
+<img width="870" height="887" alt="image" src="https://github.com/user-attachments/assets/815d297d-7e85-4309-b204-cbf68c2682df" />
+
 **Alertas de Suricata relevantes al ataque:**
+
 <img width="883" height="894" alt="image" src="https://github.com/user-attachments/assets/e38924a2-c436-4915-adce-fc4e0c72702d" />
 
 **Snort sin alertas relevantes (0%):**
+
 <img width="883" height="823" alt="image" src="https://github.com/user-attachments/assets/5547c2d6-50c3-45f1-983f-ae2dcc9aed48" />
 
 **Wazuh: ausencia de evento de la tarea programada:**
+
 <img width="883" height="267" alt="image" src="https://github.com/user-attachments/assets/a5224099-a1cf-4c7f-b80b-f13ed709d300" />
 
